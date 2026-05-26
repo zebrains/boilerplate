@@ -1,0 +1,13 @@
+{
+  "name": "angular-boilerplate",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npx @angular/cli@latest new . --skip-install --routing --style=scss --strict --force",
+    "install": "npm install",
+    "start": "npx @angular/cli@latest serve --open",
+    "build": "npx @angular/cli@latest build"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
